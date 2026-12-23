@@ -1,0 +1,9 @@
+.DS_Store
+bin/
+obj/
+/base-datos-programacion-II-main/
+.vs/
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
